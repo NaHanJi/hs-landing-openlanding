@@ -1,7 +1,7 @@
-:HL["/hs-landing-openlanding/_next/static/chunks/3x-eiwd1ibjbg.css","style"]
+:HL["/hs-landing-openlanding/_next/static/chunks/32--r4bl91h9c.css","style"]
 :HL["/hs-landing-openlanding/_next/static/media/37118adc619b7803-s.p.3kq6k02b2ysv1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/hs-landing-openlanding/_next/static/media/c3913cede75b2e08-s.p.3s8yog2ik4-yl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/hs-landing-openlanding/images/tap-6thread.jpg","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"tolvar","h":96,"c":"$Q2"}]]
-0:{"b":"3l4_R4R1PfqJQ9lhO7dxq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BXsAkX3inkVn2KkOo2dC8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
